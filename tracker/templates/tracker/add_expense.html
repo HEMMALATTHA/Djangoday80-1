@@ -1,0 +1,12 @@
+<!-- tracker/templates/tracker/add_expense.html -->
+{% extends "tracker/base.html" %}
+{% block content %}
+<div class="container mt-5">
+  <h2>Add Expense</h2>
+  <form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit" class="btn btn-primary">Add</button>
+  </form>
+</div>
+{% endblock %}
